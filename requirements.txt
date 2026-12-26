@@ -1,0 +1,7 @@
+jupyter
+kaleido
+numpy
+pandas
+plotly
+statsmodels>=0.15
+yfinance
